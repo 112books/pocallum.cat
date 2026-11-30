@@ -101,6 +101,9 @@ Barcelona, a city of contrasts, offers a rich and diverse cultural panorama, esp
 - [DOCfield Barcelona](https://docfieldbarcelona.org)  
   Festival of documentary photography and contemporary social narrative.
 
+- [BCNDH – Barcelona International Human Rights and Global Justice Photography Festival](https://bcndh.org)  
+  Every December and January the streets of Barcelona become a large open-air gallery with sixteen large-format exhibitions and more than thirty parallel activities.
+
 - [KBr FLAMA](https://www.fundacionmapfre.org)  
   Emerging talent programme linked to KBr Fundación MAPFRE.
 

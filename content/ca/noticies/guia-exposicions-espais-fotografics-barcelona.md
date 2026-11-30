@@ -108,6 +108,9 @@ Barcelona, ciutat de contrasts, ofereix un panorama cultural ric i divers, espec
 - [DOCfield Barcelona](https://docfieldbarcelona.org)  
   Festival de fotodocumental i narrativa social contemporània.
 
+- [BCNDH – Festival de Fotografia sobre Drets Humans i Justícia Global](https://bcndh.org)  
+  Cada desembre i gener, els carrers de Barcelona es converteixen en una gran galeria a peu de carrer amb una setzena d'exposicions de gran format i més de trenta activitats paral·leles.
+
 - [KBr FLAMA](https://www.fundacionmapfre.org)  
   Programa d'emergents vinculat al KBr Fundación MAPFRE.
 
