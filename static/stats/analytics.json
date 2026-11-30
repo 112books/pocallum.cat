@@ -1,10 +1,10 @@
 {
-  "generated": "2026-11-29T23:30:10.684309Z",
+  "generated": "2026-11-30T05:09:58.057588Z",
   "period": {
-    "start": "2025-11-29",
-    "end": "2026-11-29"
+    "start": "2025-11-30",
+    "end": "2026-11-30"
   },
-  "total": 2070,
+  "total": 2071,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -818,6 +818,10 @@
     {
       "date": "2026-11-28",
       "count": 5
+    },
+    {
+      "date": "2026-11-29",
+      "count": 1
     }
   ],
   "hits": [
@@ -930,16 +934,16 @@
       "count": 11
     },
     {
+      "path": "/en/serveis/books-for-actors",
+      "count": 10
+    },
+    {
       "path": "/festivals/barcelona-tattoo-expo",
       "count": 10
     },
     {
       "path": "/en/qui-som",
       "count": 10
-    },
-    {
-      "path": "/en/serveis/books-for-actors",
-      "count": 9
     },
     {
       "path": "/en/node/191/track?page=2%60",
@@ -1024,14 +1028,14 @@
   ],
   "by_lang": {
     "ca": 1750,
-    "en": 295,
+    "en": 296,
     "es": 25
   },
   "by_section": {
     "inici": 647,
     "galeria": 246,
     "festivals": 217,
-    "serveis": 191,
+    "serveis": 192,
     "noticies": 232,
     "contacte": 71,
     "blog": 50,
@@ -2061,6 +2065,17 @@
       "2026-09-11": 1,
       "2026-10-22": 1
     },
+    "/en/serveis/books-for-actors": {
+      "2026-09-01": 1,
+      "2026-09-30": 1,
+      "2026-10-08": 1,
+      "2026-10-17": 1,
+      "2026-10-30": 1,
+      "2026-11-03": 1,
+      "2026-11-11": 2,
+      "2026-11-27": 1,
+      "2026-11-29": 1
+    },
     "/festivals/barcelona-tattoo-expo": {
       "2026-07-01": 1,
       "2026-09-29": 1,
@@ -2082,16 +2097,6 @@
       "2026-10-27": 1,
       "2026-11-09": 1,
       "2026-11-11": 1
-    },
-    "/en/serveis/books-for-actors": {
-      "2026-09-01": 1,
-      "2026-09-30": 1,
-      "2026-10-08": 1,
-      "2026-10-17": 1,
-      "2026-10-30": 1,
-      "2026-11-03": 1,
-      "2026-11-11": 2,
-      "2026-11-27": 1
     },
     "/en/node/191/track?page=2%60": {
       "2026-07-13": 7,
@@ -3085,7 +3090,8 @@
       "2026-11-22": 2,
       "2026-11-24": 2,
       "2026-11-26": 2,
-      "2026-11-27": 1
+      "2026-11-27": 1,
+      "2026-11-29": 1
     },
     "legal": {
       "2026-05-27": 1,
@@ -3570,7 +3576,7 @@
     },
     {
       "path": "/cerca",
-      "count": 45
+      "count": 46
     },
     {
       "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
@@ -3653,12 +3659,12 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3453
+      "count": 3455
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 1327
+      "count": 1328
     },
     {
       "name": "Firefox",
@@ -3685,7 +3691,7 @@
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 1828
+      "count": 1830
     },
     {
       "name": "macOS",
@@ -3700,7 +3706,7 @@
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 528
+      "count": 529
     },
     {
       "name": "Linux",
@@ -3722,12 +3728,12 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 2985
+      "count": 2987
     },
     {
       "name": "phone",
       "id": "phone",
-      "count": 1020
+      "count": 1021
     },
     {
       "name": "desktophd",
@@ -3744,12 +3750,12 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 2533
+      "count": 2534
     },
     {
       "name": "United States",
       "id": "US",
-      "count": 627
+      "count": 628
     },
     {
       "name": "Brazil",
@@ -3821,12 +3827,12 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 2645
+      "count": 2650
     },
     {
       "name": "Google",
       "id": "Google",
-      "count": 320
+      "count": 322
     },
     {
       "name": "ig",
