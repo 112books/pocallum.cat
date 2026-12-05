@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-04T22:53:43.972041Z",
+  "generated": "2026-12-05T03:58:44.007336Z",
   "period": {
-    "start": "2025-12-04",
-    "end": "2026-12-04"
+    "start": "2025-12-05",
+    "end": "2026-12-05"
   },
-  "total": 2107,
+  "total": 2113,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -841,17 +841,17 @@
     },
     {
       "date": "2026-12-04",
-      "count": 1
+      "count": 7
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 624
+      "count": 626
     },
     {
       "path": "/galeria",
-      "count": 234
+      "count": 235
     },
     {
       "path": "/festivals",
@@ -891,7 +891,7 @@
     },
     {
       "path": "/obra",
-      "count": 41
+      "count": 42
     },
     {
       "path": "/serveis/books-per-actors",
@@ -931,7 +931,7 @@
     },
     {
       "path": "/festivals/barcelona-tattoo-expo",
-      "count": 14
+      "count": 15
     },
     {
       "path": "/obra/balkan-reunion",
@@ -946,12 +946,12 @@
       "count": 12
     },
     {
-      "path": "/festivals/ciutat-flamenco-barcelona",
+      "path": "/en/serveis",
       "count": 12
     },
     {
-      "path": "/en/serveis",
-      "count": 11
+      "path": "/festivals/ciutat-flamenco-barcelona",
+      "count": 12
     },
     {
       "path": "/festivals/calella-harmonica-festival",
@@ -1047,21 +1047,21 @@
     }
   ],
   "by_lang": {
-    "ca": 1782,
-    "en": 297,
+    "ca": 1787,
+    "en": 298,
     "es": 28
   },
   "by_section": {
-    "inici": 658,
-    "galeria": 250,
-    "festivals": 219,
-    "serveis": 199,
+    "inici": 660,
+    "galeria": 251,
+    "festivals": 220,
+    "serveis": 200,
     "noticies": 238,
     "contacte": 71,
     "blog": 50,
     "qui-som": 58,
     "el-blog": 49,
-    "obra": 73,
+    "obra": 74,
     "legal": 83,
     "cerca": 22,
     "node": 25,
@@ -1279,7 +1279,8 @@
       "2026-11-30": 2,
       "2026-12-01": 3,
       "2026-12-02": 4,
-      "2026-12-03": 1
+      "2026-12-03": 1,
+      "2026-12-04": 2
     },
     "/galeria": {
       "2026-05-09": 3,
@@ -1401,7 +1402,8 @@
       "2026-11-23": 2,
       "2026-11-26": 1,
       "2026-12-01": 2,
-      "2026-12-02": 2
+      "2026-12-02": 2,
+      "2026-12-04": 1
     },
     "/festivals": {
       "2026-05-09": 2,
@@ -1896,7 +1898,8 @@
       "2026-11-08": 1,
       "2026-11-10": 1,
       "2026-11-18": 1,
-      "2026-11-26": 1
+      "2026-11-26": 1,
+      "2026-12-04": 1
     },
     "/serveis/books-per-actors": {
       "2026-06-05": 2,
@@ -2048,7 +2051,8 @@
       "2026-11-10": 1,
       "2026-11-12": 1,
       "2026-12-01": 1,
-      "2026-12-02": 3
+      "2026-12-02": 3,
+      "2026-12-04": 1
     },
     "/obra/balkan-reunion": {
       "2026-08-13": 10,
@@ -2082,18 +2086,6 @@
       "2026-11-08": 1,
       "2026-11-09": 1
     },
-    "/festivals/ciutat-flamenco-barcelona": {
-      "2026-05-10": 1,
-      "2026-07-01": 1,
-      "2026-07-23": 2,
-      "2026-10-19": 1,
-      "2026-10-25": 1,
-      "2026-10-26": 1,
-      "2026-10-27": 2,
-      "2026-10-28": 1,
-      "2026-11-22": 1,
-      "2026-11-23": 1
-    },
     "/en/serveis": {
       "2026-06-03": 1,
       "2026-06-08": 1,
@@ -2105,7 +2097,20 @@
       "2026-10-30": 1,
       "2026-11-08": 1,
       "2026-11-09": 1,
-      "2026-11-11": 1
+      "2026-11-11": 1,
+      "2026-12-04": 1
+    },
+    "/festivals/ciutat-flamenco-barcelona": {
+      "2026-05-10": 1,
+      "2026-07-01": 1,
+      "2026-07-23": 2,
+      "2026-10-19": 1,
+      "2026-10-25": 1,
+      "2026-10-26": 1,
+      "2026-10-27": 2,
+      "2026-10-28": 1,
+      "2026-11-22": 1,
+      "2026-11-23": 1
     },
     "/festivals/calella-harmonica-festival": {
       "2026-05-20": 6,
@@ -2699,7 +2704,8 @@
       "2026-11-30": 3,
       "2026-12-01": 3,
       "2026-12-02": 4,
-      "2026-12-03": 1
+      "2026-12-03": 1,
+      "2026-12-04": 2
     },
     "galeria": {
       "2026-05-09": 3,
@@ -2831,7 +2837,8 @@
       "2026-11-26": 1,
       "2026-11-27": 1,
       "2026-12-01": 2,
-      "2026-12-02": 2
+      "2026-12-02": 2,
+      "2026-12-04": 1
     },
     "noticies": {
       "2026-05-09": 1,
@@ -3044,7 +3051,8 @@
       "2026-11-26": 1,
       "2026-12-01": 1,
       "2026-12-02": 3,
-      "2026-12-03": 1
+      "2026-12-03": 1,
+      "2026-12-04": 1
     },
     "serveis": {
       "2026-05-09": 2,
@@ -3149,7 +3157,7 @@
       "2026-11-30": 1,
       "2026-12-01": 1,
       "2026-12-03": 2,
-      "2026-12-04": 1
+      "2026-12-04": 2
     },
     "legal": {
       "2026-05-27": 1,
@@ -3212,7 +3220,8 @@
       "2026-11-11": 1,
       "2026-11-18": 2,
       "2026-11-26": 1,
-      "2026-12-01": 1
+      "2026-12-01": 1,
+      "2026-12-04": 1
     },
     "contacte": {
       "2026-05-09": 1,
@@ -3601,7 +3610,7 @@
     },
     {
       "path": "/festivals/barcelona-tattoo-expo",
-      "count": 14
+      "count": 15
     },
     {
       "path": "/festivals/ciutat-flamenco-barcelona",
@@ -3650,16 +3659,16 @@
       "count": 41
     },
     {
-      "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
-      "count": 35
+      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
+      "count": 40
     },
     {
       "path": "/2026/08/19/2026-08-18-isadora-passos-suspensio-capilar",
-      "count": 35
+      "count": 36
     },
     {
-      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "count": 33
+      "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
+      "count": 35
     },
     {
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
@@ -3679,7 +3688,7 @@
     },
     {
       "path": "/page/2",
-      "count": 22
+      "count": 23
     },
     {
       "path": "/2026/09/07/2026-09-06-festival-masimas-2026-el-parallel-oblidat-recordant-a-merche-mar",
@@ -3726,7 +3735,7 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3545
+      "count": 3546
     },
     {
       "name": "Safari",
@@ -3758,7 +3767,7 @@
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 1871
+      "count": 1872
     },
     {
       "name": "macOS",
@@ -3795,7 +3804,7 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 3049
+      "count": 3050
     },
     {
       "name": "phone",
@@ -3827,7 +3836,7 @@
     {
       "name": "Brazil",
       "id": "BR",
-      "count": 246
+      "count": 247
     },
     {
       "name": "Colombia",
@@ -3894,12 +3903,12 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 2687
+      "count": 2695
     },
     {
       "name": "Google",
       "id": "Google",
-      "count": 338
+      "count": 345
     },
     {
       "name": "ig",
@@ -3919,7 +3928,7 @@
     {
       "name": "www.facebook.com",
       "id": "www.facebook.com",
-      "count": 34
+      "count": 36
     },
     {
       "name": "pocallum-cat.translate.goog",
