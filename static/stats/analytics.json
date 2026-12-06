@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-05T21:07:23.746654Z",
+  "generated": "2026-12-06T02:52:41.839246Z",
   "period": {
-    "start": "2025-12-05",
-    "end": "2026-12-05"
+    "start": "2025-12-06",
+    "end": "2026-12-06"
   },
   "total": 2113,
   "total_unique": 0,
@@ -3655,12 +3655,12 @@
       "count": 46
     },
     {
-      "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
-      "count": 41
+      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
+      "count": 43
     },
     {
-      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "count": 40
+      "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
+      "count": 41
     },
     {
       "path": "/2026/08/19/2026-08-18-isadora-passos-suspensio-capilar",
@@ -3735,7 +3735,7 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3554
+      "count": 3558
     },
     {
       "name": "Safari",
@@ -3767,12 +3767,12 @@
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 1880
+      "count": 1882
     },
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 1730
+      "count": 1732
     },
     {
       "name": "Android",
@@ -3804,7 +3804,7 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 3058
+      "count": 3060
     },
     {
       "name": "phone",
@@ -3814,7 +3814,7 @@
     {
       "name": "desktophd",
       "id": "desktophd",
-      "count": 666
+      "count": 668
     },
     {
       "name": "tablet",
@@ -3841,12 +3841,12 @@
     {
       "name": "Colombia",
       "id": "CO",
-      "count": 150
+      "count": 151
     },
     {
       "name": "Ecuador",
       "id": "EC",
-      "count": 107
+      "count": 108
     },
     {
       "name": "Venezuela",
@@ -3903,7 +3903,7 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 2695
+      "count": 2703
     },
     {
       "name": "Google",
