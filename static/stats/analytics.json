@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-09T22:56:23.253296Z",
+  "generated": "2026-12-10T10:59:05.335453Z",
   "period": {
-    "start": "2025-12-09",
-    "end": "2026-12-09"
+    "start": "2025-12-10",
+    "end": "2026-12-10"
   },
-  "total": 2144,
+  "total": 2147,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -854,12 +854,16 @@
     {
       "date": "2026-12-08",
       "count": 12
+    },
+    {
+      "date": "2026-12-09",
+      "count": 3
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 636
+      "count": 638
     },
     {
       "path": "/galeria",
@@ -943,7 +947,7 @@
     },
     {
       "path": "/festivals/barcelona-tattoo-expo",
-      "count": 15
+      "count": 16
     },
     {
       "path": "/obra/balkan-reunion",
@@ -1059,14 +1063,14 @@
     }
   ],
   "by_lang": {
-    "ca": 1819,
+    "ca": 1822,
     "en": 296,
     "es": 29
   },
   "by_section": {
-    "inici": 668,
+    "inici": 670,
     "galeria": 259,
-    "festivals": 231,
+    "festivals": 232,
     "serveis": 206,
     "noticies": 241,
     "contacte": 72,
@@ -1295,7 +1299,8 @@
       "2026-12-04": 2,
       "2026-12-06": 2,
       "2026-12-07": 3,
-      "2026-12-08": 5
+      "2026-12-08": 5,
+      "2026-12-09": 2
     },
     "/galeria": {
       "2026-05-09": 3,
@@ -2075,7 +2080,8 @@
       "2026-11-12": 1,
       "2026-12-01": 1,
       "2026-12-02": 3,
-      "2026-12-04": 1
+      "2026-12-04": 1,
+      "2026-12-09": 1
     },
     "/obra/balkan-reunion": {
       "2026-08-13": 10,
@@ -2743,7 +2749,8 @@
       "2026-12-04": 2,
       "2026-12-06": 2,
       "2026-12-07": 3,
-      "2026-12-08": 6
+      "2026-12-08": 6,
+      "2026-12-09": 2
     },
     "galeria": {
       "2026-05-09": 3,
@@ -3098,7 +3105,8 @@
       "2026-12-03": 1,
       "2026-12-04": 1,
       "2026-12-06": 3,
-      "2026-12-07": 2
+      "2026-12-07": 2,
+      "2026-12-09": 1
     },
     "serveis": {
       "2026-05-09": 2,
@@ -3653,7 +3661,7 @@
     },
     {
       "path": "/festivals/barcelona-tattoo-expo",
-      "count": 15
+      "count": 16
     },
     {
       "path": "/festivals/ciutat-flamenco-barcelona",
@@ -3699,7 +3707,7 @@
     },
     {
       "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "count": 45
+      "count": 46
     },
     {
       "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
@@ -3778,12 +3786,12 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3616
+      "count": 3623
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 1355
+      "count": 1359
     },
     {
       "name": "Firefox",
@@ -3810,12 +3818,12 @@
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 1929
+      "count": 1932
     },
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 1750
+      "count": 1754
     },
     {
       "name": "Android",
@@ -3825,7 +3833,7 @@
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 542
+      "count": 546
     },
     {
       "name": "Linux",
@@ -3847,17 +3855,17 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 3131
+      "count": 3134
     },
     {
       "name": "phone",
       "id": "phone",
-      "count": 1058
+      "count": 1062
     },
     {
       "name": "desktophd",
       "id": "desktophd",
-      "count": 670
+      "count": 674
     },
     {
       "name": "tablet",
@@ -3869,7 +3877,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 2628
+      "count": 2636
     },
     {
       "name": "United States",
@@ -3884,7 +3892,7 @@
     {
       "name": "Colombia",
       "id": "CO",
-      "count": 152
+      "count": 154
     },
     {
       "name": "Ecuador",
@@ -3919,7 +3927,7 @@
     {
       "name": "Vietnam",
       "id": "VN",
-      "count": 57
+      "count": 58
     },
     {
       "name": "Argentina",
@@ -3946,12 +3954,12 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 2750
+      "count": 2761
     },
     {
       "name": "Google",
       "id": "Google",
-      "count": 347
+      "count": 349
     },
     {
       "name": "ig",
@@ -3966,7 +3974,7 @@
     {
       "name": "chatgpt.com",
       "id": "chatgpt.com",
-      "count": 66
+      "count": 67
     },
     {
       "name": "www.facebook.com",
