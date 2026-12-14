@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-13T18:39:36.075548Z",
+  "generated": "2026-12-14T08:23:00.892045Z",
   "period": {
-    "start": "2025-12-13",
-    "end": "2026-12-13"
+    "start": "2025-12-14",
+    "end": "2026-12-14"
   },
-  "total": 2169,
+  "total": 2172,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -870,16 +870,20 @@
     {
       "date": "2026-12-12",
       "count": 7
+    },
+    {
+      "date": "2026-12-13",
+      "count": 3
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 641
+      "count": 642
     },
     {
       "path": "/galeria",
-      "count": 244
+      "count": 245
     },
     {
       "path": "/festivals",
@@ -903,7 +907,7 @@
     },
     {
       "path": "/noticies/guia-exposicions-espais-fotografics-barcelona",
-      "count": 53
+      "count": 54
     },
     {
       "path": "/blog",
@@ -1075,16 +1079,16 @@
     }
   ],
   "by_lang": {
-    "ca": 1836,
+    "ca": 1839,
     "en": 303,
     "es": 30
   },
   "by_section": {
-    "inici": 674,
-    "galeria": 265,
+    "inici": 675,
+    "galeria": 266,
     "festivals": 232,
     "serveis": 213,
-    "noticies": 242,
+    "noticies": 243,
     "contacte": 73,
     "blog": 50,
     "qui-som": 58,
@@ -1314,7 +1318,8 @@
       "2026-12-08": 5,
       "2026-12-09": 2,
       "2026-12-10": 2,
-      "2026-12-12": 1
+      "2026-12-12": 1,
+      "2026-12-13": 1
     },
     "/galeria": {
       "2026-05-09": 3,
@@ -1440,7 +1445,8 @@
       "2026-12-04": 1,
       "2026-12-07": 2,
       "2026-12-08": 3,
-      "2026-12-10": 4
+      "2026-12-10": 4,
+      "2026-12-13": 1
     },
     "/festivals": {
       "2026-05-09": 2,
@@ -1789,7 +1795,8 @@
       "2026-11-19": 1,
       "2026-11-24": 2,
       "2026-11-30": 2,
-      "2026-12-10": 1
+      "2026-12-10": 1,
+      "2026-12-13": 1
     },
     "/blog": {
       "2026-05-09": 1,
@@ -2781,7 +2788,8 @@
       "2026-12-08": 6,
       "2026-12-09": 2,
       "2026-12-10": 3,
-      "2026-12-12": 1
+      "2026-12-12": 1,
+      "2026-12-13": 1
     },
     "galeria": {
       "2026-05-09": 3,
@@ -2920,7 +2928,8 @@
       "2026-12-08": 3,
       "2026-12-10": 4,
       "2026-12-11": 1,
-      "2026-12-12": 1
+      "2026-12-12": 1,
+      "2026-12-13": 1
     },
     "noticies": {
       "2026-05-09": 1,
@@ -3043,7 +3052,8 @@
       "2026-12-03": 1,
       "2026-12-07": 2,
       "2026-12-08": 1,
-      "2026-12-10": 1
+      "2026-12-10": 1,
+      "2026-12-13": 1
     },
     "festivals": {
       "2026-05-09": 4,
@@ -3672,7 +3682,7 @@
     },
     {
       "path": "/noticies/guia-exposicions-espais-fotografics-barcelona",
-      "count": 53
+      "count": 54
     },
     {
       "path": "/noticies/2026-07-festival-blues-barcelona",
@@ -3739,12 +3749,12 @@
       "count": 87
     },
     {
-      "path": "/2026/07/26/2026-07-25-una-jornada-amb-els-barcelona-gipsy-balkan-orchestra",
+      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
       "count": 49
     },
     {
-      "path": "/2026/12/01/2026-12-01-dia-mundial-de-la-sida-dibuixar-el-cos-habitar-lespai",
-      "count": 48
+      "path": "/2026/07/26/2026-07-25-una-jornada-amb-els-barcelona-gipsy-balkan-orchestra",
+      "count": 49
     },
     {
       "path": "/cerca",
@@ -3827,12 +3837,12 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3659
+      "count": 3666
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 1364
+      "count": 1366
     },
     {
       "name": "Firefox",
@@ -3859,22 +3869,22 @@
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 1947
+      "count": 1951
     },
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 1771
+      "count": 1772
     },
     {
       "name": "Android",
       "id": "Android",
-      "count": 590
+      "count": 592
     },
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 551
+      "count": 553
     },
     {
       "name": "Linux",
@@ -3896,12 +3906,12 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 3167
+      "count": 3172
     },
     {
       "name": "phone",
       "id": "phone",
-      "count": 1068
+      "count": 1072
     },
     {
       "name": "desktophd",
@@ -3918,12 +3928,12 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 2660
+      "count": 2665
     },
     {
       "name": "United States",
       "id": "US",
-      "count": 666
+      "count": 667
     },
     {
       "name": "Brazil",
@@ -3995,12 +4005,12 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 2778
+      "count": 2781
     },
     {
       "name": "Google",
       "id": "Google",
-      "count": 358
+      "count": 362
     },
     {
       "name": "ig",
