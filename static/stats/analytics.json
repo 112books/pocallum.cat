@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T12:59:31.670818Z",
+  "generated": "2026-12-16T21:32:41.174101Z",
   "period": {
     "start": "2025-12-16",
     "end": "2026-12-16"
@@ -3881,12 +3881,12 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3781
+      "count": 3802
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 1384
+      "count": 1388
     },
     {
       "name": "Firefox",
@@ -3913,7 +3913,7 @@
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 2044
+      "count": 2060
     },
     {
       "name": "macOS",
@@ -3928,12 +3928,12 @@
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 564
+      "count": 568
     },
     {
       "name": "Linux",
       "id": "Linux",
-      "count": 309
+      "count": 314
     },
     {
       "name": "Desconegut",
@@ -3950,12 +3950,12 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 3278
+      "count": 3299
     },
     {
       "name": "phone",
       "id": "phone",
-      "count": 1097
+      "count": 1101
     },
     {
       "name": "desktophd",
@@ -3972,17 +3972,17 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 2722
+      "count": 2726
     },
     {
       "name": "United States",
       "id": "US",
-      "count": 696
+      "count": 707
     },
     {
       "name": "Brazil",
       "id": "BR",
-      "count": 252
+      "count": 253
     },
     {
       "name": "Colombia",
@@ -4002,7 +4002,7 @@
     {
       "name": "Indonesia",
       "id": "ID",
-      "count": 74
+      "count": 75
     },
     {
       "name": "United Kingdom",
@@ -4017,7 +4017,7 @@
     {
       "name": "Vietnam",
       "id": "VN",
-      "count": 66
+      "count": 67
     },
     {
       "name": "Germany",
@@ -4025,13 +4025,13 @@
       "count": 64
     },
     {
-      "name": "Bangladesh",
-      "id": "BD",
-      "count": 59
-    },
-    {
       "name": "France",
       "id": "FR",
+      "count": 61
+    },
+    {
+      "name": "Bangladesh",
+      "id": "BD",
       "count": 59
     },
     {
