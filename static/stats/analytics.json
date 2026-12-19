@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-18T22:32:13.311210Z",
+  "generated": "2026-12-19T01:47:36.682145Z",
   "period": {
-    "start": "2025-12-18",
-    "end": "2026-12-18"
+    "start": "2025-12-19",
+    "end": "2026-12-19"
   },
-  "total": 2217,
+  "total": 2222,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -890,12 +890,16 @@
     {
       "date": "2026-12-17",
       "count": 8
+    },
+    {
+      "date": "2026-12-18",
+      "count": 5
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 655
+      "count": 658
     },
     {
       "path": "/galeria",
@@ -946,11 +950,11 @@
       "count": 38
     },
     {
-      "path": "/en/legal/privacitat",
-      "count": 26
+      "path": "/cerca",
+      "count": 27
     },
     {
-      "path": "/cerca",
+      "path": "/en/legal/privacitat",
       "count": 26
     },
     {
@@ -1082,36 +1086,36 @@
       "count": 7
     },
     {
+      "path": "/noticies/2026-06-la-juganera",
+      "count": 7
+    },
+    {
       "path": "/festivals/carnestoltes-nou-barris",
       "count": 7
     },
     {
       "path": "/festivals/flamenco-de-barrio",
       "count": 7
-    },
-    {
-      "path": "/noticies/2026-11-40-anys-de-blues",
-      "count": 6
     }
   ],
   "by_lang": {
-    "ca": 1875,
+    "ca": 1880,
     "en": 311,
     "es": 31
   },
   "by_section": {
-    "inici": 688,
+    "inici": 691,
     "galeria": 269,
     "festivals": 240,
     "serveis": 220,
-    "noticies": 246,
+    "noticies": 247,
     "contacte": 77,
     "qui-som": 61,
     "el-blog": 54,
     "blog": 50,
     "obra": 78,
+    "cerca": 27,
     "legal": 81,
-    "cerca": 26,
     "node": 25,
     "vijazz-2025-the-jazz-that-brought-me-back-home": 9,
     "serveis-fotografics-2": 8,
@@ -1338,7 +1342,8 @@
       "2026-12-14": 5,
       "2026-12-15": 2,
       "2026-12-16": 4,
-      "2026-12-17": 2
+      "2026-12-17": 2,
+      "2026-12-18": 3
     },
     "/galeria": {
       "2026-05-09": 3,
@@ -2021,13 +2026,6 @@
       "2026-12-14": 1,
       "2026-12-17": 1
     },
-    "/en/legal/privacitat": {
-      "2026-08-13": 12,
-      "2026-08-14": 11,
-      "2026-08-16": 1,
-      "2026-08-17": 1,
-      "2026-12-17": 1
-    },
     "/cerca": {
       "2026-05-09": 1,
       "2026-05-16": 1,
@@ -2051,7 +2049,15 @@
       "2026-12-07": 1,
       "2026-12-08": 1,
       "2026-12-12": 1,
-      "2026-12-16": 1
+      "2026-12-16": 1,
+      "2026-12-18": 1
+    },
+    "/en/legal/privacitat": {
+      "2026-08-13": 12,
+      "2026-08-14": 11,
+      "2026-08-16": 1,
+      "2026-08-17": 1,
+      "2026-12-17": 1
     },
     "/noticies/2026-07-festival-blues-barcelona": {
       "2026-07-06": 7,
@@ -2383,6 +2389,14 @@
       "2026-12-12": 1,
       "2026-12-17": 1
     },
+    "/noticies/2026-06-la-juganera": {
+      "2026-06-02": 2,
+      "2026-06-03": 1,
+      "2026-06-24": 1,
+      "2026-07-12": 1,
+      "2026-09-07": 1,
+      "2026-12-18": 1
+    },
     "/festivals/carnestoltes-nou-barris": {
       "2026-05-10": 2,
       "2026-05-16": 1,
@@ -2419,13 +2433,6 @@
       "2026-09-22": 1,
       "2026-09-25": 1,
       "2026-12-07": 1
-    },
-    "/noticies/2026-06-la-juganera": {
-      "2026-06-02": 2,
-      "2026-06-03": 1,
-      "2026-06-24": 1,
-      "2026-07-12": 1,
-      "2026-09-07": 1
     },
     "/en/contacte": {
       "2026-05-21": 1,
@@ -2842,7 +2849,8 @@
       "2026-12-14": 5,
       "2026-12-15": 2,
       "2026-12-16": 4,
-      "2026-12-17": 2
+      "2026-12-17": 2,
+      "2026-12-18": 3
     },
     "galeria": {
       "2026-05-09": 3,
@@ -3110,7 +3118,8 @@
       "2026-12-10": 1,
       "2026-12-13": 1,
       "2026-12-14": 1,
-      "2026-12-17": 2
+      "2026-12-17": 2,
+      "2026-12-18": 1
     },
     "festivals": {
       "2026-05-09": 4,
@@ -3609,7 +3618,8 @@
       "2026-12-07": 1,
       "2026-12-08": 1,
       "2026-12-12": 1,
-      "2026-12-16": 1
+      "2026-12-16": 1,
+      "2026-12-18": 1
     },
     "node": {
       "2026-07-02": 1,
@@ -3775,8 +3785,8 @@
       "count": 7
     },
     {
-      "path": "/noticies/2026-11-40-anys-de-blues",
-      "count": 6
+      "path": "/noticies/2026-06-la-juganera",
+      "count": 7
     }
   ],
   "festivals_top": [
@@ -3848,7 +3858,7 @@
     },
     {
       "path": "/2026/12/12/2026-12-12-brighton-64-se-traspasa",
-      "count": 31
+      "count": 32
     },
     {
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
@@ -3859,11 +3869,11 @@
       "count": 28
     },
     {
-      "path": "/2026/09/20/2026-09-19-festa-major-de-verdum-verdum-punkfest",
-      "count": 25
+      "path": "/arxiu",
+      "count": 26
     },
     {
-      "path": "/arxiu",
+      "path": "/2026/09/20/2026-09-19-festa-major-de-verdum-verdum-punkfest",
       "count": 25
     },
     {
@@ -3891,12 +3901,12 @@
       "count": 18
     },
     {
-      "path": "/2026/07/31/2026-07-30-primeres-proves-per-al-repte-retrats-lents-de-112-revelats",
+      "path": "/categories",
       "count": 18
     },
     {
-      "path": "/2026/11/14/2026-11-13-i-13-sant-xibeco-les-festes-dhivern-a-la-prosperitat",
-      "count": 17
+      "path": "/2026/07/31/2026-07-30-primeres-proves-per-al-repte-retrats-lents-de-112-revelats",
+      "count": 18
     }
   ],
   "wizard_funnel": {
@@ -3911,7 +3921,7 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3872
+      "count": 3873
     },
     {
       "name": "Safari",
@@ -3943,7 +3953,7 @@
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 2119
+      "count": 2120
     },
     {
       "name": "macOS",
@@ -3980,7 +3990,7 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 3367
+      "count": 3368
     },
     {
       "name": "phone",
@@ -4007,7 +4017,7 @@
     {
       "name": "United States",
       "id": "US",
-      "count": 732
+      "count": 733
     },
     {
       "name": "Brazil",
@@ -4079,7 +4089,7 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 2919
+      "count": 2951
     },
     {
       "name": "Google",
@@ -4104,7 +4114,7 @@
     {
       "name": "www.facebook.com",
       "id": "www.facebook.com",
-      "count": 36
+      "count": 38
     },
     {
       "name": "pocallum-cat.translate.goog",
