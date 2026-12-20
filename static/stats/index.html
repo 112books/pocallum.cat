@@ -39,7 +39,7 @@
   const CFG = {
     siteName:     'pocallum.cat',
     gcUrl:        'https://pocallum.goatcounter.com',
-    pwHash:       'ec689a6b20231cab576cd7604ab478777e3e23bd4e4822dbc841779afa57fbbf',
+    pwHash:       '990a1dfa1164a0cefc6c8fc528864be21c0ac0e4f47d779828899973e5e8facd',
     dataUrl:      'analytics.json',
     rawUrl:       'https://raw.githubusercontent.com/112books/pocallum.cat/main/static/stats/analytics.json',
     sectionNames: {
@@ -806,8 +806,11 @@ function renderAll(data) {
   setText('kpi-30d',   fmt(mes30));
   setText('kpi-total', fmt(total));
   setText('sub-total', fmtPeriod(p.start, p.end));
-  const daysWithData = hbd.filter(d => d.count > 0).length;
-  setText('kpi-pps',   daysWithData > 0 ? (total / daysWithData).toFixed(1) : '—');
+  // Mitjana per dia = total / dies naturals del tram amb dades (no pels dies
+  // que tenen alguna visita, que n'infla el resultat).
+  const firstWithData = hbd.find(d => d.count > 0);
+  const daysSpan = firstWithData ? Math.round((new Date(isoToday() + 'T12:00:00') - new Date(firstWithData.date + 'T12:00:00')) / 86400000) + 1 : 0;
+  setText('kpi-pps',   daysSpan > 0 ? (total / daysSpan).toFixed(1) : '—');
   setText('kpi-avgtime', fmtDuration(data.avg_time_on_site_seconds));
 
   const gen = data.generated
