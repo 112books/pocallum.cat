@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T02:51:56.743011Z",
+  "generated": "2026-12-20T08:53:06.022071Z",
   "period": {
     "start": "2025-12-20",
     "end": "2026-12-20"
@@ -3925,7 +3925,7 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 3964
+      "count": 3984
     },
     {
       "name": "Safari",
@@ -3957,7 +3957,7 @@
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 2189
+      "count": 2209
     },
     {
       "name": "macOS",
@@ -3994,7 +3994,7 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 3445
+      "count": 3463
     },
     {
       "name": "phone",
@@ -4009,29 +4009,29 @@
     {
       "name": "tablet",
       "id": "tablet",
-      "count": 275
+      "count": 277
     }
   ],
   "locations": [
     {
       "name": "Spain",
       "id": "ES",
-      "count": 2758
+      "count": 2759
     },
     {
       "name": "United States",
       "id": "US",
-      "count": 763
+      "count": 773
     },
     {
       "name": "Brazil",
       "id": "BR",
-      "count": 261
+      "count": 262
     },
     {
       "name": "Colombia",
       "id": "CO",
-      "count": 160
+      "count": 161
     },
     {
       "name": "Ecuador",
@@ -4041,7 +4041,7 @@
     {
       "name": "Indonesia",
       "id": "ID",
-      "count": 80
+      "count": 81
     },
     {
       "name": "Venezuela",
@@ -4076,7 +4076,7 @@
     {
       "name": "Bangladesh",
       "id": "BD",
-      "count": 63
+      "count": 64
     },
     {
       "name": "Argentina",
@@ -4086,7 +4086,7 @@
     {
       "name": "Netherlands",
       "id": "NL",
-      "count": 53
+      "count": 55
     }
   ],
   "refs": [
