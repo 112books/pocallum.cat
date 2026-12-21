@@ -4,6 +4,40 @@ Registre de sessions de treball i canvis rellevants.
 
 ---
 
+## 2026-12-21 — Pipeline únic de propostes i client nou: Amanda Delfo (ABBA Golden Dream)
+
+**🗂️ `clients/_index.md` — pipeline de propostes (tot en un sol lloc)**
+
+- Fins ara hi havia dos controls que no es parlaven: la pestanya **Missatges** del dashboard
+  (`/stats/`, leads del formulari amb estat `nou`/`llegit`/`fet`) i les fitxes de client al
+  directori privat. Les consultes que arribaven per mail no entraven enlloc.
+- `clients/_index.md` passa a ser el **pipeline únic**: totes les consultes amb origen, estat,
+  pressupost, hores, propera acció i data. Dues taules (Obertes / Tancades), llegenda d'estats
+  i regles de seguiment (respondre en < 24 h hàbils; primer toc als 3–4 dies; descartat als 15).
+- El dashboard queda com a **bústia crua** del formulari: el `fet` només vol dir «ja ho he atès».
+  El que entra pel formulari i val la pena es copia al pipeline el mateix dia.
+- `clients/README.md` documenta el flux (registrar → `nou-client.sh` → pressupost → seguiment).
+
+**👤 Client nou: Amanda Delfo / ABBA Golden Dream**
+
+- Directori `clients/amanda-delfo/` amb fitxa, correus, pressupostos, full de ruta i control horari.
+- Consulta per mail (2026-12-21): sessió d'estudi amb els **4 cantants** del grup tribut ABBA,
+  amb vestuari d'escena i **sense fons blanc**, per a cartelleria, dossier i xarxes.
+- Proposta v1: **4 h a estudi amb camerino · 3 canvis d'ambient · 40–50 finals** (horitzontal i
+  vertical, llarg costat 5.000 px + TIFF/CMYK + web) · lliurament 7–10 dies · llicència 2 anys.
+- Preu: **1.800 € + IVA** (sòl 1.400 €). Opcions: segona ubicació +250 €, llicència 5 anys
+  +200 €, reportatge de concert a part.
+- PDF amb la marca: `clients/amanda-delfo/pressupostos/2026-12-21-proposta-abba-golden-dream.pdf`
+  (+ HTML editable) — portada fosca, Syne/Chicago/IBM Plex, accent `#FF5500`, 3 pàgines.
+- Mail de resposta en esborrany, amb les cinc dades que demana respostes tancades (durada,
+  finals, termini, llicència i camerino). Pendent d'enviar.
+
+**📌 Pipeline: Martí Osuna vençut**
+
+- La propera acció del 19/11 ha caducat: queda marcat amb ⚠️ (darrer toc o descartat).
+
+---
+
 ## 2026-11-23 (vespre) — La fitxa de Google alinea el web, i un formulari de tres camps
 
 **📍 Fitxa de Google Business Profile**
