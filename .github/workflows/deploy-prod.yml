@@ -46,14 +46,58 @@ jobs:
           ssh-keyscan -H "$REMOTE_HOST" >> ~/.ssh/known_hosts 2>/dev/null
 
           # Rsync: substitueix tot el contingut del docroot ~/www excepte:
-          #   - blog/       → vhost propi (blog.pocallum.cat), INTOCABLE
+          #   - blog/        → vhost propi (blog.pocallum.cat), INTOCABLE
           #   - .well-known/ → validació ACME del panell
-          #   - cgi-bin/    → sistema del compte
-          # --no-perms: no pot canviar permisos del docroot arrel (SSH amb permisos restringits).
-          rsync -rlzv --delete \
-            --exclude='blog/' \
-            --exclude='.well-known/' \
-            --exclude='cgi-bin/' \
-            --no-perms \
-            public/ \
-            "${REMOTE_USER}@${REMOTE_HOST}:${REMOTE_PATH}/"
+          #   - cgi-bin/     → sistema del compte
+          # --delay-updates + --delete-delay: aplica els canvis (i les esborrades) al
+          #   final, de cop → si la connexió cau a mig camí, la web NO queda a mitges.
+          # --no-perms --omit-dir-times: no pot canviar permisos ni timestamps del docroot arrel.
+          ssh_opts="-o StrictHostKeyChecking=accept-new -o ServerAliveInterval=15 -o ServerAliveCountMax=4 -o ConnectTimeout=15"
+          ok=0
+          for i in 1 2 3; do
+            echo "→ rsync, intent ${i}/3"
+            log=$(mktemp)
+            rc=0
+            rsync -rlzv --delete-delay --delay-updates --partial --timeout=120 \
+              --exclude='blog/' \
+              --exclude='.well-known/' \
+              --exclude='cgi-bin/' \
+              --no-perms \
+              --omit-dir-times \
+              --stats \
+              -e "ssh ${ssh_opts}" \
+              public/ \
+              "${REMOTE_USER}@${REMOTE_HOST}:${REMOTE_PATH}/" >"$log" 2>&1 || rc=$?
+            cat "$log"
+
+            if [ "${rc}" -eq 0 ]; then
+              ok=1
+              rm -f "$log"
+              break
+            fi
+
+            # Error conegut (Dinahosting): l'usuari SSH no pot fer chmod sobre l'ARREL
+            # del docroot → rsync avisa "failed to modify permissions on ...: Operation
+            # not permitted" i surt amb codi 23 DESPRÉS d'haver transferit i aplicat
+            # tots els fitxers. El desplegament és bo. Se n'accepta NOMÉS aquest cas
+            # exacte (codi 23 + cap altre error d'rsync + senyal que s'ha transferit).
+            modif_perms=$(grep -c '^rsync: \[generator\] failed to modify permissions on' "$log" || true)
+            altres=$(grep '^rsync: ' "$log" | grep -vc 'failed to modify permissions on' || true)
+            if [ "${rc}" -eq 23 ] && [ "${modif_perms}" -gt 0 ] && [ "${altres}" -eq 0 ] \
+               && grep -q 'Number of regular files transferred' "$log"; then
+              echo "⚠️ rsync: avís conegut (no es pot canviar el permís de l'arrel del docroot;"
+              echo "   Operation not permitted). Els fitxers s'han transferit i aplicat: desplegament bo."
+              ok=1
+              rm -f "$log"
+              break
+            fi
+
+            echo "⚠️ rsync ha fallat (intent ${i}/3, codi ${rc}); reintent en 10 s…"
+            grep '^rsync: ' "$log" | head -5 || true
+            rm -f "$log"
+            sleep 10
+          done
+          if [ "${ok}" != "1" ]; then
+            echo "❌ rsync no ha pogut completar el desplegament després de 3 intents."
+            exit 1
+          fi
