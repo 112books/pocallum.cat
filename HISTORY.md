@@ -50,6 +50,9 @@ Registre de sessions de treball i canvis rellevants.
   dades que falten: quants looks, referències visuals i dates a partir de l'11 de gener.
 - **Espai per canviar-se:** l'estudi és just per a quatre; per canviar de vestuari, els espais
   de la Nau Bostik. No prometre cap camerino propi (corregit al PDF i a la fitxa).
+- **ENVIAT el 2026-12-21** amb el PDF adjunt. Estat del pipeline: `pressupostat`. Seguiment
+  marcat el 2026-12-29 (després de Nadal) i descartat automàtic el 2027-01-05 si no contesta.
+- Text net per copiar del mail: `clients/amanda-delfo/correus/2026-12-21-mail-per-enviar.md`.
 - Referència de preus que ja havíem fet servir: **Ciutat Flamenco 2026** (directe: 10 fotos
   200 € · galeria fins a 100, 350 €) i **Martí Osuna** (estudi analògic, 1.500 €).
 
