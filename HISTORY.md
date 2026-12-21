@@ -45,8 +45,11 @@ Registre de sessions de treball i canvis rellevants.
   **sense tecnicismes**: nombre d'imatges i «TIFF + JPG (alta i baixa per a xarxes)», res de píxels.
 - Plantejament: els 4 membres per separat i després el grup; vestuari i look com a
   protagonistes; fons segons els vestits (recomanació: blanc, pel joc posterior).
-- Mail de resposta en esborrat: primer demana **quants looks** necessiten i què volen de debò,
-  després dona l'escala de preus del PDF. Pendent d'enviar.
+- Mail de resposta en esborrany (per enviar amb el PDF adjunt): respon les cinc preguntes
+  del seu mail —durada, fotos, termini, llicència i **espai per canviar-se**— i demana les tres
+  dades que falten: quants looks, referències visuals i dates a partir de l'11 de gener.
+- **Espai per canviar-se:** l'estudi és just per a quatre; per canviar de vestuari, els espais
+  de la Nau Bostik. No prometre cap camerino propi (corregit al PDF i a la fitxa).
 - Referència de preus que ja havíem fet servir: **Ciutat Flamenco 2026** (directe: 10 fotos
   200 € · galeria fins a 100, 350 €) i **Martí Osuna** (estudi analògic, 1.500 €).
 
