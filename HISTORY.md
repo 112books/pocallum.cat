@@ -23,14 +23,32 @@ Registre de sessions de treball i canvis rellevants.
 - Directori `clients/amanda-delfo/` amb fitxa, correus, pressupostos, full de ruta i control horari.
 - Consulta per mail (2026-12-21): sessió d'estudi amb els **4 cantants** del grup tribut ABBA,
   amb vestuari d'escena i **sense fons blanc**, per a cartelleria, dossier i xarxes.
-- Proposta v1: **4 h a estudi amb camerino · 3 canvis d'ambient · 40–50 finals** (horitzontal i
-  vertical, llarg costat 5.000 px + TIFF/CMYK + web) · lliurament 7–10 dies · llicència 2 anys.
-- Preu: **1.800 € + IVA** (sòl 1.400 €). Opcions: segona ubicació +250 €, llicència 5 anys
-  +200 €, reportatge de concert a part.
-- PDF amb la marca: `clients/amanda-delfo/pressupostos/2026-12-21-proposta-abba-golden-dream.pdf`
-  (+ HTML editable) — portada fosca, Syne/Chicago/IBM Plex, accent `#FF5500`, 3 pàgines.
-- Mail de resposta en esborrany, amb les cinc dades que demana respostes tancades (durada,
-  finals, termini, llicència i camerino). Pendent d'enviar.
+- Quatre versions de la proposta el mateix dia, cada una més afinada:
+  - **v1** (descartada): 4 h a estudi, 40–50 finals, 1.800 € + IVA.
+  - **v2** (descartada): dues opcions — digital color 1.600 € / analògic 1.950 €.
+  - **v3** (descartada): tres camins — digital, analògic i sessió casual a l'exterior.
+  - **v4** (actual): **escala per looks** i preus per tancar («millor pardal a la mà que cent
+    volant»).
+- **v4 — escala de looks** (cada bloc de 2 looks = 1,5 h de sessió; 4 individus + grup junts):
+
+  | Looks | Sessió | Digital | Analògic |
+  |---|---|---|---|
+  | 2 | 1,5 h | 500 € | 650 € |
+  | 4 | 3 h | 800 € | 1.000 € |
+  | 6 | 4,5 h | 1.100 € | 1.350 € |
+
+  Amb ~30 fotos digitals / ~20 analògiques per bloc de 2 looks. **Sessió extra a l'exterior
+  +300 €** (cotxe d'època —cal trobar-lo—, parc, pont, lloc singular amb Barcelona al
+  darrere). No inclou perruqueria ni maquillatge. Disponibilitat a partir de l'11 de gener.
+- PDF v4 amb la marca: `clients/amanda-delfo/pressupostos/2026-12-21-proposta-abba-golden-dream.pdf`
+  (+ HTML editable) — portada fosca, Syne/Chicago/IBM Plex, accent `#FF5500`, 4 pàgines,
+  **sense tecnicismes**: nombre d'imatges i «TIFF + JPG (alta i baixa per a xarxes)», res de píxels.
+- Plantejament: els 4 membres per separat i després el grup; vestuari i look com a
+  protagonistes; fons segons els vestits (recomanació: blanc, pel joc posterior).
+- Mail de resposta en esborrat: primer demana **quants looks** necessiten i què volen de debò,
+  després dona l'escala de preus del PDF. Pendent d'enviar.
+- Referència de preus que ja havíem fet servir: **Ciutat Flamenco 2026** (directe: 10 fotos
+  200 € · galeria fins a 100, 350 €) i **Martí Osuna** (estudi analògic, 1.500 €).
 
 **📌 Pipeline: Martí Osuna vençut**
 
