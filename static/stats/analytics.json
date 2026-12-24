@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-23T21:43:02.340998Z",
+  "generated": "2026-12-24T02:03:21.147571Z",
   "period": {
-    "start": "2025-12-23",
-    "end": "2026-12-23"
+    "start": "2025-12-24",
+    "end": "2026-12-24"
   },
-  "total": 5670,
+  "total": 5695,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -921,13 +921,17 @@
     },
     {
       "date": "2026-12-23",
-      "count": 0
+      "count": 24
+    },
+    {
+      "date": "2026-12-24",
+      "count": 1
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 670
+      "count": 672
     },
     {
       "path": "/galeria",
@@ -963,7 +967,7 @@
     },
     {
       "path": "/qui-som",
-      "count": 51
+      "count": 52
     },
     {
       "path": "/blog",
@@ -1127,19 +1131,19 @@
     }
   ],
   "by_lang": {
-    "ca": 1905,
-    "en": 316,
+    "ca": 1908,
+    "en": 317,
     "es": 31
   },
   "by_section": {
-    "inici": 707,
+    "inici": 709,
     "galeria": 273,
-    "festivals": 241,
+    "festivals": 242,
     "serveis": 224,
     "noticies": 247,
     "contacte": 80,
     "el-blog": 57,
-    "qui-som": 61,
+    "qui-som": 62,
     "blog": 50,
     "obra": 81,
     "cerca": 27,
@@ -1374,7 +1378,8 @@
       "2026-12-19": 4,
       "2026-12-20": 5,
       "2026-12-21": 2,
-      "2026-12-22": 1
+      "2026-12-22": 1,
+      "2026-12-23": 2
     },
     "/galeria": {
       "2026-05-09": 3,
@@ -1944,7 +1949,8 @@
       "2026-12-01": 1,
       "2026-12-14": 1,
       "2026-12-15": 1,
-      "2026-12-16": 1
+      "2026-12-16": 1,
+      "2026-12-23": 1
     },
     "/blog": {
       "2026-05-09": 1,
@@ -2473,6 +2479,14 @@
       "2026-09-08": 1,
       "2026-10-19": 1
     },
+    "/en/festivals": {
+      "2026-05-09": 2,
+      "2026-09-25": 1,
+      "2026-10-15": 1,
+      "2026-10-27": 1,
+      "2026-11-09": 1,
+      "2026-12-23": 1
+    },
     "/noticies/2026-11-40-anys-de-blues": {
       "2026-11-18": 2,
       "2026-11-24": 2,
@@ -2494,13 +2508,6 @@
       "2026-09-22": 1,
       "2026-09-25": 1,
       "2026-12-07": 1
-    },
-    "/en/festivals": {
-      "2026-05-09": 2,
-      "2026-09-25": 1,
-      "2026-10-15": 1,
-      "2026-10-27": 1,
-      "2026-11-09": 1
     },
     "/es/serveis": {
       "2026-11-22": 1,
@@ -2900,7 +2907,8 @@
       "2026-12-19": 5,
       "2026-12-20": 5,
       "2026-12-21": 2,
-      "2026-12-22": 1
+      "2026-12-22": 1,
+      "2026-12-23": 2
     },
     "galeria": {
       "2026-05-09": 3,
@@ -3275,7 +3283,8 @@
       "2026-12-14": 1,
       "2026-12-15": 1,
       "2026-12-16": 3,
-      "2026-12-20": 1
+      "2026-12-20": 1,
+      "2026-12-23": 1
     },
     "serveis": {
       "2026-05-09": 2,
@@ -3575,7 +3584,8 @@
       "2026-12-01": 1,
       "2026-12-14": 1,
       "2026-12-15": 1,
-      "2026-12-16": 1
+      "2026-12-16": 1,
+      "2026-12-23": 1
     },
     "el-blog": {
       "2026-09-16": 3,
@@ -3889,11 +3899,11 @@
     },
     {
       "path": "/2026/07/26/2026-07-25-una-jornada-amb-els-barcelona-gipsy-balkan-orchestra",
-      "count": 49
+      "count": 50
     },
     {
       "path": "/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d.",
-      "count": 43
+      "count": 44
     },
     {
       "path": "/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat",
@@ -3905,19 +3915,19 @@
     },
     {
       "path": "/2026/12/12/2026-12-12-brighton-64-se-traspasa",
-      "count": 33
+      "count": 34
+    },
+    {
+      "path": "/2026/10/19/2026-10-18-ciutat-flamenco-districte-flamenco",
+      "count": 29
     },
     {
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
       "count": 29
     },
     {
-      "path": "/2026/10/19/2026-10-18-ciutat-flamenco-districte-flamenco",
-      "count": 28
-    },
-    {
       "path": "/arxiu",
-      "count": 28
+      "count": 29
     },
     {
       "path": "/2026/09/20/2026-09-19-festa-major-de-verdum-verdum-punkfest",
@@ -3963,12 +3973,12 @@
     "wizard-s4": 6,
     "wizard-sent": 6
   },
-  "avg_time_on_site_seconds": 43,
+  "avg_time_on_site_seconds": 42,
   "browsers": [
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 4114
+      "count": 4115
     },
     {
       "name": "Safari",
@@ -4000,7 +4010,7 @@
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 2337
+      "count": 2338
     },
     {
       "name": "macOS",
@@ -4037,7 +4047,7 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 3589
+      "count": 3590
     },
     {
       "name": "phone",
@@ -4064,7 +4074,7 @@
     {
       "name": "United States",
       "id": "US",
-      "count": 814
+      "count": 815
     },
     {
       "name": "Brazil",
@@ -4136,7 +4146,7 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 3161
+      "count": 3183
     },
     {
       "name": "Google",
@@ -4146,12 +4156,12 @@
     {
       "name": "ig",
       "id": "ig",
-      "count": 86
+      "count": 87
     },
     {
       "name": "l.instagram.com",
       "id": "l.instagram.com",
-      "count": 80
+      "count": 81
     },
     {
       "name": "chatgpt.com",
