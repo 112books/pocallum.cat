@@ -34,17 +34,21 @@
 
   <!--
     Sveltia CMS · bundle autoallotjat (opció per defecte)
-    Versió pinada: 0.271.0
+    Versió pinada: 5.26.1
     Actualitza amb: ./scripts/update-vendor.sh
+
+    Ha de ser un script CLÀSSIC (sense type="module") i amb un src que acabi en
+    «/sveltia-cms.js»: el CMS es localitza amb document.currentScript o amb aquest
+    selector per saber on són els chunks. Amb type="module" no s'inicia.
   -->
-  <script type="module" src="sveltia-cms.js"></script>
+  <script src="./sveltia-cms.js"></script>
 
   <!--
     Alternativa: CDN pinada amb SRI (si no vols autoallotjar el bundle).
     Descomenta aquest bloc i comenta l'anterior.
-    <script type="module"
-      src="https://unpkg.com/@sveltia/cms@0.271.0/dist/sveltia-cms.js"
-      integrity="sha384-rsJ8XRbFXCMUkLHuu3VtCXePoIw1SMqSb5g7f927VhoGUYcTq1u5nX4hmogI0+TB"
+    <script
+      src="https://unpkg.com/@sveltia/cms@5.26.1/dist/sveltia-cms.js"
+      integrity="sha384-7hfFSCfS/2Qe5QzusSV8Ez7znAchBSTJbBJGc81ttgtzJKbprPZRnuY89o3LsW0p"
       crossorigin="anonymous"></script>
   -->
 
