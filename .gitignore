@@ -12,3 +12,6 @@ clients/
 
 # tgb — estat local, no es versiona
 .tgb/
+
+# Copies de seguretat dels scripts del CMS (rollout.sh, sync.sh)
+*.bak-*
