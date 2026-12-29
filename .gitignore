@@ -15,3 +15,7 @@ clients/
 
 # Copies de seguretat dels scripts del CMS (rollout.sh, sync.sh)
 *.bak-*
+
+# Cau de Python
+__pycache__/
+*.pyc
