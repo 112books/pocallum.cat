@@ -4,6 +4,14 @@ Registre de sessions de treball i canvis rellevants.
 
 ---
 
+## 2027-01-02 (vespre) — Desplegament fallat per `ssh-keyscan`
+
+- El desplegament del commit `f7ca1ab8` (només documentació) va fallar al pas d'rsync als 5 segons,
+  sense cap missatge. Causa deduïda: `ssh-keyscan` no va connectar amb Dinahosting, els errors anaven
+  a `/dev/null` i `bash -e` va avortar abans dels reintents d'rsync. Reexecutat, va passar.
+- `deploy-prod.yml`: `ssh-keyscan` amb 3 reintents, `-T 15` i errors visibles (`a7daad48`).
+- Pendent: `actions/checkout@v4` avisa que Node.js 20 està obsolet.
+
 ## 2027-01-02 — Auditoria amb `far`: CSP, imatges 404, sitemap i contrast
 
 - **CSP (el més greu, no sortia com a tal a l'informe):** `style-src 'self'` bloquejava tots els
