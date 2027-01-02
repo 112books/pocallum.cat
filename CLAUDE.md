@@ -254,10 +254,13 @@ directori per client amb cinc documents fixos: `fitxa.md`, `correus.md`,
 --bg:     #080808   /* fons principal */
 --bg2:    #111111   /* fons seccions alternes */
 --fg:     #f0f0f0   /* text principal */
---mid:    #777777   /* text secundari */
+--mid:    #909090   /* text secundari */
 --line:   #1c1c1c   /* separadors */
 --accent: #FF5500   /* taronja — CTA, logo dot, botons primaris */
 ```
+
+Contrast (mínim 4,5:1 en text petit): sobre taronja, text `#080808` (mai blanc); cap gris més fosc
+que `#808080` per a text, i sense `opacity` per atenuar-lo.
 
 ### Principis de disseny
 - Negre profund + blanc pur + taronja d'accent

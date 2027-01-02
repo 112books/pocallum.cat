@@ -4,6 +4,24 @@ Registre de sessions de treball i canvis rellevants.
 
 ---
 
+## 2027-01-02 — Auditoria amb `far`: CSP, imatges 404, sitemap i contrast
+
+- **CSP (el més greu, no sortia com a tal a l'informe):** `style-src 'self'` bloquejava tots els
+  `style=""`. El camp trampa anti-spam es veia a `/contacte/`, i es perdien el fons de les capçaleres
+  de servei i de la 404. Afegit `style-src-attr 'unsafe-inline'` a `static/.htaccess` (`613592b7`).
+- **404:** 3 pàgines de servei en castellà apuntaven a 6 imatges inexistents; ara fan servir les
+  mateixes fotos que les catalanes.
+- **Sitemap:** les taxonomies buides (`/es/equip/`, `/es/tags/`, amb noindex) ja no hi surten.
+- **Accessibilitat** (`c61c5a0e`): grisos a `#808080` sense opacitat, text `#080808` sobre taronja,
+  logo sense `aria-label` contradictori i camp de cerca etiquetat. `axe` a producció: 0 problemes
+  crítics o greus a `/`, `/cerca/`, `/com-funciona/`, `/contacte/`, `/el-blog/` i `/qui-som/`.
+
+**Pendent:** títols duplicats (sobretot fotos de galeria), LCP de `/cerca/` (3,7 s), Brotli
+(Dinahosting), `404.html` serveix JPEG grans sense WebP (un de 3,9 MB), passar `far` de nou.
+A `far`: «no hi ha WebP» és fals (`<picture>`) i el «falta CSP» no desa quina URL l'ha fet saltar.
+
+---
+
 ## 2026-12-21 — Pipeline únic de propostes i client nou: Amanda Delfo (ABBA Golden Dream)
 
 **🗂️ `clients/_index.md` — pipeline de propostes (tot en un sol lloc)**
