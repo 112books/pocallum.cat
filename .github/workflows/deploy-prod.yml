@@ -43,7 +43,13 @@ jobs:
           mkdir -p ~/.ssh
           echo "$SSH_PRIVATE_KEY" > ~/.ssh/id_ed25519
           chmod 600 ~/.ssh/id_ed25519
-          ssh-keyscan -H "$REMOTE_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+          # Amb bash -e, un keyscan fallit avortava el pas abans dels reintents d'rsync
+          # i sense cap missatge. Si fallen els 3, rsync ho prova igualment (accept-new).
+          for i in 1 2 3; do
+            ssh-keyscan -T 15 -H "$REMOTE_HOST" >> ~/.ssh/known_hosts && break
+            echo "⚠️ ssh-keyscan ha fallat (intent ${i}/3); reintent en 10 s…"
+            sleep 10
+          done
 
           # Rsync: substitueix tot el contingut del docroot ~/www excepte:
           #   - blog/        → vhost propi (blog.pocallum.cat), INTOCABLE
