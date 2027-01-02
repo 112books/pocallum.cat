@@ -27,6 +27,9 @@
       }
     });
 
+    const camp = document.querySelector('.pagefind-ui__search-input');
+    if (camp) { camp.setAttribute('aria-label', camp.placeholder); }
+
     const params = new URLSearchParams(window.location.search);
     const q = params.get('q');
     if (q) {

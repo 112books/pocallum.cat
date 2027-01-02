@@ -125,7 +125,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; color: 
   left: var(--space-4);
   z-index: 9999;
   background: var(--accent);
-  color: #fff;
+  color: #080808;
   font-family: var(--f-mono);
   font-size: 0.8rem;
   letter-spacing: 0.05em;
@@ -173,7 +173,7 @@ h1, h2, h3, h4 {
 }
 .btn--primary {
   background: var(--accent);
-  color: #fff;
+  color: #080808;
   border-color: var(--accent);
 }
 .btn--primary:hover { background: transparent; color: var(--accent); }
@@ -1771,7 +1771,7 @@ a.noticies-thumb { display: block; text-decoration: none; color: inherit; }
 .wiz-step-dot.is-done {
   background: var(--accent);
   border-color: var(--accent);
-  color: #fff;
+  color: #080808;
 }
 .wiz-step-dot.is-active {
   border-color: var(--accent);
@@ -2220,7 +2220,7 @@ input.wiz-checkbox:checked + .wiz-consent__box::after {
   letter-spacing: 0.03em;
   color: var(--mid);
 }
-.testimoni__entitat { color: var(--mid); opacity: 0.75; }
+.testimoni__entitat { color: #808080; }
 
 /* ── CTA block ─────────────────────────────────────────────────────────────── */
 .section--serveis-cta { text-align: center; }
@@ -2592,8 +2592,7 @@ input.wiz-checkbox:checked + .wiz-consent__box::after {
   font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--mid);
-  opacity: 0.5;
+  color: #808080;
   margin-bottom: var(--space-6);
 }
 .clients-list {
@@ -2607,12 +2606,12 @@ input.wiz-checkbox:checked + .wiz-consent__box::after {
 .clients-link {
   display: flex;
   align-items: center;
-  color: #444;
+  color: #808080;
   text-decoration: none;
   transition: color 0.2s;
 }
 .clients-link:hover {
-  color: #777;
+  color: var(--fg);
 }
 .clients-link img {
   height: 28px;
@@ -2683,8 +2682,7 @@ input.wiz-checkbox:checked + .wiz-consent__box::after {
 .footer-location {
   font-family: var(--f-mono);
   font-size: 0.75rem;
-  color: var(--mid);
-  opacity: 0.65;
+  color: #808080;
 }
 .footer-nav-row {
   display: flex;
