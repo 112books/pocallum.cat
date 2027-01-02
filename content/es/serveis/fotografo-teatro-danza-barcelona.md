@@ -2,7 +2,7 @@
 translationKey: serveis-teatre-dansa
 title: "Fotógrafo de teatro y danza en Barcelona"
 description: "Fotografía de teatro, danza contemporánea, circo y artes escénicas en Barcelona. Documentación de espectáculos, estrenos y material de prensa."
-image: "/images/serveis/teatre-dansa/teatre-dansa-01.jpg"
+image: "/images/serveis/teatre-dansa/voces-dansa-sufi-chiara-salvati.jpg"
 faqs:
   - q: "¿Qué documentáis de un espectáculo?"
     a: "Ensayo general o función completa con libertad de movimiento, más un bloque de retratos de compañía si hace falta. Entregamos una selección editada pensada para prensa, dossier de producción y redes sociales."
@@ -19,8 +19,8 @@ El teatro y la danza no se pueden repetir, pero sí se pueden documentar. La dif
 Conocemos las reglas del espacio escénico: dónde se puede estar, cuándo no se puede disparar, qué momentos sostienen una imagen y cuáles no dicen nada. Sin flash y sin ruido. La función manda.
 
 <div class="servei-page__imgs">
-  <img src="/images/serveis/teatre-dansa/teatre-dansa-01.jpg" alt="Fotografía de teatro en Barcelona">
-  <img src="/images/serveis/teatre-dansa/teatre-dansa-02.jpg" alt="Danza contemporánea documentada por Pocallum">
+  <img src="/images/serveis/teatre-dansa/voces-dansa-sufi-chiara-salvati.jpg" alt="Fotografía de teatro en Barcelona">
+  <img src="/images/serveis/teatre-dansa/be-water-laura-guiteras.jpg" alt="Danza contemporánea documentada por Pocallum">
 </div>
 
 ## ¿Qué documentamos?

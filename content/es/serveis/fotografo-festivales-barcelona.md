@@ -2,7 +2,7 @@
 translationKey: serveis-festivals-i-sales
 title: "Fotógrafo de festivales y salas de concierto en Barcelona"
 description: "Cobertura fotográfica oficial de festivales, salas de concierto y muestras culturales en Barcelona y Cataluña. Archivo diario para prensa y redes."
-image: "/images/serveis/festivals-i-sales/festival-01.jpg"
+image: "/images/galeria/MG_9379.jpg"
 related:
   - text: "Fotografía de conciertos y directos"
     url: "es/serveis/fotografo-conciertos-barcelona/"
@@ -22,8 +22,8 @@ Un festival no es un concierto largo. Es un ritmo: varios escenarios, cambios de
 Hemos cubierto festivales de jazz, blues, flamenco, música del mundo, circo y muestras culturales. Conocemos la producción: sabemos dónde se puede estar y dónde no, y hablamos antes con el equipo para no estorbar a nadie.
 
 <div class="servei-page__imgs">
-  <img src="/images/serveis/festivals-i-sales/festival-01.jpg" alt="Cobertura fotográfica de festival en Barcelona">
-  <img src="/images/serveis/festivals-i-sales/festival-02.jpg" alt="Fotografía oficial de festival">
+  <img src="/images/galeria/MG_9379.jpg" alt="Cobertura fotográfica de festival en Barcelona">
+  <img src="/images/serveis/festivals-i-sales/Django-Reinhardt-Festival.jpg" alt="Fotografía oficial de festival">
 </div>
 
 ## ¿Qué incluye?

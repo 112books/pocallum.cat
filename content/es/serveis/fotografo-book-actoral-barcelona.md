@@ -2,7 +2,7 @@
 translationKey: serveis-books-per-actors
 title: "Fotógrafo de book actoral en Barcelona"
 description: "Book de fotos para actores y actrices en Barcelona. Retrato profesional para casting, agencias y prensa, en estudio o exterior. Analógico y digital."
-image: "/images/serveis/books-per-actors/book-actores-01.jpg"
+image: "/images/galeria/IMG_2331.jpg"
 faqs:
   - q: "¿Qué incluye un book actoral?"
     a: "Una sesión de dos a tres horas con varios looks, ropa y expresión, y una selección editada de 12 a 20 imágenes finales. Entregamos las fotos en alta resolución para impresión y en versión optimizada para casting online."
@@ -19,8 +19,8 @@ Un book no es un book de modelo. Para actores y actrices, el book tiene que ense
 Trabajamos en estudio o en exterior con luz natural, en analógico o digital según el proyecto. La sesión dura entre dos y tres horas, con cambio de ropa y de registro, para que salgas con un abanico de imágenes realmente útil.
 
 <div class="servei-page__imgs">
-  <img src="/images/serveis/books-per-actors/book-actores-01.jpg" alt="Book de fotos para actores en Barcelona">
-  <img src="/images/serveis/books-per-actors/book-actores-02.jpg" alt="Retrato de actor profesional">
+  <img src="/images/galeria/2025-12-11-Hassel-PanF+@80-Adria-Bernal-0010.jpg" alt="Book de fotos para actores en Barcelona">
+  <img src="/images/galeria/2023-12-03-Ariadna-LM4-2-HR50-B-0086.jpg" alt="Retrato de actor profesional">
 </div>
 
 ## ¿Para qué sirve un book actoral?

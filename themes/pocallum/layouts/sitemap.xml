@@ -3,7 +3,8 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   {{- range .Data.Pages }}
-  {{- if and (not .Params.noindex) (not .Sitemap.Disable) }}
+  {{- $emptyTax := and (in (slice "taxonomy" "term") .Kind) (eq (len .Pages) 0) }}
+  {{- if and (not .Params.noindex) (not .Sitemap.Disable) (not $emptyTax) }}
   <url>
     <loc>{{ .Permalink }}</loc>
     {{- if not .Lastmod.IsZero }}
