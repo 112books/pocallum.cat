@@ -1,10 +1,10 @@
 {
-  "generated": "2027-01-01T19:30:11.228976Z",
+  "generated": "2027-01-02T00:59:49.584580Z",
   "period": {
-    "start": "2026-01-01",
-    "end": "2027-01-01"
+    "start": "2026-01-02",
+    "end": "2027-01-02"
   },
-  "total": 5788,
+  "total": 5794,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -957,7 +957,11 @@
     },
     {
       "date": "2027-01-01",
-      "count": 1
+      "count": 7
+    },
+    {
+      "date": "2027-01-02",
+      "count": 0
     }
   ],
   "hits": [
@@ -1011,7 +1015,7 @@
     },
     {
       "path": "/serveis/books-per-actors",
-      "count": 38
+      "count": 39
     },
     {
       "path": "/cerca",
@@ -1086,15 +1090,15 @@
       "count": 11
     },
     {
+      "path": "/festivals/clot-en-blues",
+      "count": 10
+    },
+    {
       "path": "/en/qui-som",
       "count": 10
     },
     {
       "path": "/en/node/191/track?page=2%60",
-      "count": 9
-    },
-    {
-      "path": "/festivals/clot-en-blues",
       "count": 9
     },
     {
@@ -1163,15 +1167,15 @@
     }
   ],
   "by_lang": {
-    "ca": 1908,
+    "ca": 1910,
     "en": 325,
     "es": 35
   },
   "by_section": {
     "inici": 712,
     "galeria": 277,
-    "festivals": 239,
-    "serveis": 228,
+    "festivals": 240,
+    "serveis": 229,
     "noticies": 249,
     "contacte": 81,
     "el-blog": 57,
@@ -2106,7 +2110,8 @@
       "2026-11-24": 2,
       "2026-12-10": 1,
       "2026-12-14": 1,
-      "2026-12-17": 1
+      "2026-12-17": 1,
+      "2027-01-01": 1
     },
     "/cerca": {
       "2026-05-09": 1,
@@ -2351,6 +2356,18 @@
       "2026-09-11": 1,
       "2026-10-22": 1
     },
+    "/festivals/clot-en-blues": {
+      "2026-07-02": 1,
+      "2026-07-06": 1,
+      "2026-07-08": 1,
+      "2026-09-27": 1,
+      "2026-10-20": 1,
+      "2026-11-07": 1,
+      "2026-11-08": 1,
+      "2026-11-22": 1,
+      "2026-11-26": 1,
+      "2027-01-01": 1
+    },
     "/en/qui-som": {
       "2026-06-03": 1,
       "2026-08-11": 2,
@@ -2366,17 +2383,6 @@
       "2026-07-13": 7,
       "2026-07-14": 1,
       "2026-07-20": 1
-    },
-    "/festivals/clot-en-blues": {
-      "2026-07-02": 1,
-      "2026-07-06": 1,
-      "2026-07-08": 1,
-      "2026-09-27": 1,
-      "2026-10-20": 1,
-      "2026-11-07": 1,
-      "2026-11-08": 1,
-      "2026-11-22": 1,
-      "2026-11-26": 1
     },
     "/en/vijazz-2025-the-jazz-that-brought-me-back-home": {
       "2026-06-28": 1,
@@ -3338,7 +3344,8 @@
       "2026-12-16": 3,
       "2026-12-20": 1,
       "2026-12-23": 1,
-      "2026-12-25": 1
+      "2026-12-25": 1,
+      "2027-01-01": 1
     },
     "serveis": {
       "2026-05-09": 2,
@@ -3453,7 +3460,8 @@
       "2026-12-16": 3,
       "2026-12-17": 2,
       "2026-12-21": 4,
-      "2026-12-28": 1
+      "2026-12-28": 1,
+      "2027-01-01": 1
     },
     "obra": {
       "2026-06-03": 4,
@@ -3929,7 +3937,7 @@
     },
     {
       "path": "/festivals/clot-en-blues",
-      "count": 9
+      "count": 10
     },
     {
       "path": "/festivals/nou-barris-meets-new-orleans",
@@ -3970,12 +3978,12 @@
       "count": 35
     },
     {
-      "path": "/arxiu",
+      "path": "/2026/10/19/2026-10-18-ciutat-flamenco-districte-flamenco",
       "count": 30
     },
     {
-      "path": "/2026/10/19/2026-10-18-ciutat-flamenco-districte-flamenco",
-      "count": 29
+      "path": "/arxiu",
+      "count": 30
     },
     {
       "path": "/2026/09/20/2026-09-19-casal-de-barri-de-prosperitat-tributo-a-amaral",
@@ -4035,7 +4043,7 @@
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 1428
+      "count": 1430
     },
     {
       "name": "Firefox",
@@ -4067,7 +4075,7 @@
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 1814
+      "count": 1816
     },
     {
       "name": "Android",
@@ -4099,7 +4107,7 @@
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 3674
+      "count": 3676
     },
     {
       "name": "phone",
@@ -4121,7 +4129,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 2815
+      "count": 2817
     },
     {
       "name": "United States",
@@ -4198,7 +4206,7 @@
     {
       "name": "Desconegut",
       "id": "Desconegut",
-      "count": 3255
+      "count": 3260
     },
     {
       "name": "Google",
@@ -4218,7 +4226,7 @@
     {
       "name": "chatgpt.com",
       "id": "chatgpt.com",
-      "count": 71
+      "count": 72
     },
     {
       "name": "www.facebook.com",
